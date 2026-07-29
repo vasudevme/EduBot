@@ -1,0 +1,24 @@
+# Environment files (Contains secret keys)
+.env
+.env.*
+*.env
+backend/.env
+frontend/.env
+
+# Python & Virtual Environments
+.venv/
+venv/
+ENV/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Node & Frontend Build Distribution
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.DS_Store
+Thumbs.db
